@@ -1,16 +1,25 @@
-## Hi there 👋
+### I'm helladoughvibes 👋
 
-<!--
-**helladoughvibes/helladoughvibes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Exploring memory safety, systems programming, and high-performance CLI tools. Based in Malaysia.
 
-Here are some ideas to get you started:
+<details>
+<summary><b>Quick intro</b></summary>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- currently deep in performance tuning
+- reach me at **@helladoughvibes** on GitHub
+- probably overthinking a database schema right now
+- shipping small and often
+- rewrites it once, then leaves it alone
+
+<p align="center">
+  <img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=helladoughvibes&layout=compact&langs_count=8&hide_border=true&theme=nightowl" alt="Top languages" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=helladoughvibes&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=nightowl" alt="helladoughvibes GitHub stats" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Rust-39d353?style=for-the-badge&logoColor=white" alt="Rust" /> <img src="https://img.shields.io/badge/WebAssembly-39d353?style=for-the-badge&logoColor=white" alt="WebAssembly" /> <img src="https://img.shields.io/badge/C-39d353?style=for-the-badge&logoColor=white" alt="C" /> <img src="https://img.shields.io/badge/Linux-39d353?style=for-the-badge&logoColor=white" alt="Linux" /> <img src="https://img.shields.io/badge/Git-39d353?style=for-the-badge&logoColor=white" alt="Git" />
+</p>
+
+</details>
+
+<sub>Open to interesting conversations and collabs.</sub>
